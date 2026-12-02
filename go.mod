@@ -3,7 +3,7 @@ module github.com/fopina/websudo
 go 1.25.0
 
 require (
-	github.com/elazarl/goproxy v1.9.4
+	github.com/elazarl/goproxy v1.9.5
 	github.com/spf13/cobra v1.10.2
 	github.com/stretchr/testify v1.12.1
 	github.com/tidwall/gjson v1.20.3
